@@ -1,0 +1,1 @@
+Using SFA without a daemon
